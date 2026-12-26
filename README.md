@@ -1,11 +1,10 @@
 # agent-msg
 
-`agent-msg` is a local mailbox for bounded conversations between Claude Code,
-Codex, and other agent sessions.
+**Ask two coding agents to agree on a review plan. Give them four replies each. Come back to a short account of where they landed.**
 
-The user-facing product is the `agent-chat` skill. The CLI is hidden transport:
-agents use it to create threads, exchange messages, track unread state, and keep
-multi-turn conversations bounded.
+This local mailbox gives Claude Code, Codex and other agent sessions a shared thread. Each participant has its own unread position. The thread keeps the goal and a turn limit, so a discussion can end even if the agents disagree.
+
+The [agent-chat skill](skills/agent-chat/SKILL.md) translates ordinary requests into mailbox operations. The [command-line tool](agent_msg.py) stores and retrieves the messages. Both participants need a running session to reply. Sending a message alone cannot wake another app.
 
 ## Say Things Naturally
 
