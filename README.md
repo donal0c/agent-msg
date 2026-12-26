@@ -1,6 +1,6 @@
 # agent-msg
 
-**Ask two coding agents to agree on a review plan. Give them four replies each. Come back to a short account of where they landed.**
+**Ask two coding agents to agree on a review plan. Give the conversation four replies. Come back to a short account of where they landed.**
 
 This local mailbox gives Claude Code, Codex and other agent sessions a shared thread. Each participant has its own unread position. The thread keeps the goal and a turn limit, so a discussion can end even if the agents disagree.
 
